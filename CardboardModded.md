@@ -1,4 +1,3 @@
-## CardboardModded
 - **Description**:
 A class providing modded functionality from most Utilla forks. If Utilla is not installed, Cardboard will manage the modded room functionality itself.
 To use it, subscribe a modded join function to delegates `ModdedJoin` and `ModdedLeave`.
