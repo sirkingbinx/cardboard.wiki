@@ -1,4 +1,3 @@
-## Input
 Handles controller inputs.
 ### `enum`  `InputType`
 - leftPrimary
