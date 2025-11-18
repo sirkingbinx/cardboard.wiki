@@ -1,28 +1,9 @@
-Handles controller inputs.
-### `enum`  `InputType`
-- leftPrimary
-- leftSecondary
-- leftGrip
-- leftTrigger
-- leftStick
+Input manages all the input. Such wow.
 
-- rightPrimary
-- rightSecondary
-- rightGrip
-- rightTrigger
-- rightStick
+> [!NOTE]
+> `GetInput()` is not recommended. Instead, you should be using the class's fields, such as `leftGrip`, etc.
+> It ensures that you have the correct type referenced at compile time and is a bit closer to type safety.
 
-### `bool`  `Input.GetValue(InputType _inputType)`
-- **Description**: Gathers the value of the `_inputType`.
-- **Example**:
-    ```cs
-    void Update()
-    {
-        if (Input.GetValue(InputType.rightPrimary))
-        {
-            // stuff to do when the right primary is pressed
-            // you couldn't have figured out how to use GetValue() without me
-            // thank me for my services by starring the CardboardLib repository
-        }
-    }
-    ```
+## `bool|dynamic` `GetInput(InputType|SpecialInputType)`
+GetInput returns a bool when called with an InputType, and is returned with some value when using `SpecialInputType`.
+SpecialInputType is reserved for input types which cannot be expressed with booleans, like the position of a joystick.
